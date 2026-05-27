@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+p{
+    color: rgba(2, 3, 0, 0.822);
+}
+header{
+    color: rgb(36, 2, 7);
+    font-size: 20px;
+    text-align: center;
+}
+main{
+    background: rgb(128, 44, 90);
+}
+
+main{
+    width: 80%;
+    margin:30px auto 0px auto;
+}
+img{
+    width: 100%;
+    margin: 20px 0 20px 0
+}
+
+h1{
+    font-size: 25px;
+    text-align: center ;
+}
+p{
+    text-align: justify;
+}
+footer{
+    text-align: center;
+    font-size: 12px;
+    margin:30px 0 ;
+}
